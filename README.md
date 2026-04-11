@@ -1,1 +1,1 @@
-https://github.com/LinaLunaLi171/slozhno-sosredotochitsya-ad
+https://github.com/whyn0n3/slozhno-sosredotochitsya-ad
